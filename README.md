@@ -1,6 +1,7 @@
 # A Mirabolic Fixed-Field Sieve for Koblitz's Conjecture
 
-**Author:** Minh Khoa Pham (`Independent researcher`) · **License:** CC BY 4.0
+**Author:** Minh Khoa Pham (`Independent researcher`) · **License:** CC BY 4.0  
+**Preprint:** [`hexagon:2612.05006v1`](https://hexagonmath.org/abs/2612.05006)
 
 ## Headline Results (Pure Dedekind-Zeta ERH — Zero Artin Holomorphy, Zero Symmetric-Power RH)
 1. **Mirabolic Fixed-Field Identity & Level $\theta = 1/4$ (Theorem 1.3):** Doubles the 25-year non-CM GRH level of distribution from $\theta = 1/8$ (and beats GRH+AHC's $\theta = 1/5$) to $\theta = 1/4$ via exact $|G_{d_2}|$-cancellation on mirabolic fixed fields $F_\ell = \mathbb{Q}(P_\ell)$.
